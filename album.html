@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Album | Eras</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="profile.html">Profile</a>
+  <a class="active" href="album.html">Album</a>
+  <a href="contact.html">Contact</a>
+</nav>
+
+<div class="container album-page">
+
+  <div class="section show">
+    <h1>The Eras</h1>
+    <p>Setiap album adalah dunia dengan warna dan emosi berbeda.</p>
+  </div>
+
+  <div class="album-grid section show">
+    <div class="album-card" onclick="openLightbox(this.querySelector('img').src)">
+      <img src="taylor 1.jpg">
+    </div>
+
+    <div class="album-card" onclick="openLightbox(this.querySelector('img').src)">
+      <img src="taylor 2.jpg">
+    </div>
+
+    <div class="album-card" onclick="openLightbox(this.querySelector('img').src)">
+      <img src="taylor 3.jpg">
+      
+    </div>
+    
+  </div>
+
+</div>
+
+
+<div class="lightbox" id="lightbox" onclick="closeLightbox()">
+  <img id="light-img">
+</div>
+
+<footer class="footer-custom">
+            <div class="container">
+                <p class="mb-2" style="font-size: 0.9rem; opacity: 0.8;">© 2025 Copyright</p>
+                
+                <div class="footer-name">
+                    IRMA RAHMAWATI
+                </div>
+                
+                <div class="footer-separator"></div>
+                
+                <p class="mb-0 small">
+                    NIM: 251011700024 | Kelas: 01SIFP001
+                </p>
+                <p class="small mb-0 footer-uni">
+                    Program Studi Sistem Informasi - Universitas Pamulang
+                </p>
+            </div>
+        </footer>
+<script src="script.js"></script>
+</body>
+</html>
