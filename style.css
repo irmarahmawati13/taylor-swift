@@ -332,4 +332,12 @@ footer {
             text-align: center;
             padding: 10px;
             margin-top: 10%;
+
+        }
+footer-separator {
+            height: 2px;
+            width: 60%;
+            margin: 15px auto;
+            background: linear-gradient(to right, transparent, var(--accent-yellow), transparent);
+            opacity: 0.5;
         }
